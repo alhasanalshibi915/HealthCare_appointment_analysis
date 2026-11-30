@@ -45,3 +45,4 @@ Source: https://www.kaggle.com/datasets/kanakbaghel/hospital-management-dataset
 License: CC BY-SA 4.0
 
 The dataset is attributed to its creator. Please refer to the dataset page for the license terms, especially if redistributing modified versions of the dataset.
+![Power BI Dashboard](dashboard.png)
